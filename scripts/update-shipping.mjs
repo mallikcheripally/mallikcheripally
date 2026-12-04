@@ -20,29 +20,19 @@ const PROJECTS = [
         title: 'session-steward',
         repo: 'mallikcheripally/session-steward',
         npm: 'session-steward',
+        site: 'https://mallikcheripally.com/open-source/session-steward',
         blurb:
-            'Local session manager for Codex and Claude Code — keeps context, history and state ' +
-            'where you can actually see it',
+            'See all your Claude Code and Codex sessions in one place, clean up old ones safely, or continue a session in the other tool. ' +
+            'Runs in the browser, the terminal or over MCP.',
     },
     {
         title: 'colore-js',
         repo: 'mallikcheripally/colore-js',
         npm: 'colore-js',
+        site: 'https://mallikcheripally.com/open-source/colore-js',
         blurb:
-            'Color toolkit: conversion across every CSS format, manipulation, harmony generation, ' +
-            'and contrast/accessibility analysis',
-    },
-    {
-        title: 'deep-equal-js',
-        repo: 'mallikcheripally/deep-equal-js',
-        npm: 'deep-equal-js',
-        blurb: 'Deep equality checks, written for the hot path',
-    },
-    {
-        title: 'react-refocus',
-        repo: 'mallikcheripally/react-refocus',
-        npm: 'react-refocus',
-        blurb: 'Focus management for React — keyboard navigation and a11y primitives that don\'t fight the DOM',
+            'A TypeScript color library with no dependencies. Mix colors in OKLCH, build palettes and themes, ' +
+            'and check and fix text contrast (WCAG 2 and APCA).',
     },
 ];
 
@@ -72,8 +62,8 @@ async function signals(project) {
             json(`https://registry.npmjs.org/${project.npm}/latest`),
             json(`https://api.npmjs.org/downloads/point/last-month/${project.npm}`),
         ]);
-        if (meta?.version) bits.push(`\`v${meta.version}\``);
-        if (dl?.downloads > 0) bits.push(`${compact(dl.downloads)} downloads/mo`);
+        // small download counts read worse than none
+        if (dl?.downloads >= 1000) bits.push(`${compact(dl.downloads)} downloads a month`);
     }
 
     if (project.repo) {
@@ -85,17 +75,15 @@ async function signals(project) {
     return bits.length ? bits.join(' · ') : project.fallback ?? '';
 }
 
-function link(project) {
-    return project.repo
-        ? `**[${project.title}](https://github.com/${project.repo})**`
-        : `**${project.title}**`;
-}
-
 const rows = await Promise.all(
-    PROJECTS.map(async (p) => `| ${link(p)} | ${p.blurb} | ${await signals(p)} |`),
+    PROJECTS.map(async (p) => {
+        const extra = await signals(p);
+        const more = p.site ? ` [More](${p.site})` : '';
+        return `- [${p.title}](https://github.com/${p.repo})${extra ? ` (${extra})` : ''}<br>\n  ${p.blurb}${more}`;
+    }),
 );
 
-const table = ['| Project | What it is | |', '| :-- | :-- | :-- |', ...rows].join('\n');
+const table = rows.join('\n');
 
 const readme = await readFile(README, 'utf8');
 const before = readme.indexOf(START);

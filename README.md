@@ -1,133 +1,33 @@
-<div align="center">
+I'm Mallik Cheripally, a Staff Software Engineer at [Deepen AI](https://www.deepen.ai) in Hyderabad. I've been building software for over ten years, and I've taken a lot of new products from an empty repo to production, including the AI and data pipelines behind them.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/main/assets/hero-light.svg">
-  <img alt="Mallik Cheripally — Staff Engineer at Deepen AI, Hyderabad" src="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/main/assets/hero-light.svg" width="100%">
-</picture>
+I joined Deepen in 2018 and was promoted to Staff in 2022. I set technical direction for the products I own, built the design system our products share, and coach the engineers I work with.
 
-<br>
+## Case Studies
 
-<a href="https://www.linkedin.com/in/mallikcheripally"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0E14?style=flat-square&logo=linkedin&logoColor=6AA9FF&labelColor=0B0E14"></a>
-<a href="https://www.npmjs.com/~mallikcheripally"><img alt="npm" src="https://img.shields.io/badge/npm-0B0E14?style=flat-square&logo=npm&logoColor=F0A868&labelColor=0B0E14"></a>
-<a href="https://github.com/mallikcheripally?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-0B0E14?style=flat-square&logo=github&logoColor=E6EAF2&labelColor=0B0E14"></a>
+- [Deepen Annotate](https://www.deepen.ai/annotate), the platform AI teams use to label their training data. I've been on it since 2018, came up with most of its features, and set the architecture for its image, 3D, video, text and audio editors and built most of them.
+- [Labeling images 100,000 pixels wide in the browser](https://mallikcheripally.com/work/gigapixel-images). The editor topped out around 15,000 pixels wide, and an image this size needs about 40 GB just to decode. I built a tile backend so they open and pan like a map, with every labeling tool still working.
+- [Moving our build from Webpack to Rspack](https://mallikcheripally.com/work/build-migration) was my call. Dev startup went from about a minute to under a second, and cloud builds from six minutes to under one, at about 85% less cost.
+- [Blurring faces and license plates in camera footage](https://mallikcheripally.com/work/pii-anonymization). I built a pipeline that holds up in motion blur, aerial shots and low light, where open-source detectors like RetinaFace miss, and the tool to run it.
+- [Up to 55× faster rendering in the 3D labeling editor](https://mallikcheripally.com/work/dense-3d-performance). Lidar scenes with millions of points a frame lagged and leaked memory over long sessions. I profiled and fixed it. Label text now renders about 55× faster, and dense scenes respond about 2.5× faster.
+- [Learning Hub](https://mallikcheripally.com/work/learning-hub) teaches people to label data, then grades their work and draws every mistake right on the image or 3D scan. I planned, designed and built it, frontend and backend.
+- [An AI agent that labels images and checks its own work](https://mallikcheripally.com/work/labeling-agent). I came up with it and built it. On real self-driving footage its masks score around 0.95 IoU (how closely they match the true outline), where the raw vision models scored 0.2–0.4.
 
-</div>
+More case studies at [mallikcheripally.com/work](https://mallikcheripally.com/work).
 
-<br>
-
-## What I do
-
-Ten years building for the web. At **Deepen AI** I've taken more than five products from an empty
-repo to production: proposing the features, designing them, and writing them. I lead and mentor the
-engineers working alongside me.
-
-The work tends to be the same shape each time. Dense, technical workflows that have to feel simple,
-stay fast as the data grows, and stay maintainable as the team does.
-
-<br>
-
-## Selected work
-
-**Products, end to end.** More than five products from empty repo to production. I came up with the
-features, designed them, and built them. I've also researched vision-model pipelines for automated
-labelling.
-
-**Design systems, and the UX underneath them.** A design system of around 150 components serving
-8–10 products, on top of a component surface in the thousands. Tokens and interaction patterns that
-make separate products feel like one.
-
-**Build systems and developer experience.** A webpack 5 to Rspack migration I took end to end.
-**Dev builds went from 30–60s to 1–2s, production builds from 4–5 minutes to about 15s**, on a
-codebase of hundreds of screens and thousands of components. Keeping a large frontend fast to work
-in is a thread that runs through most of what I do.
-
-**Performance at scale.** Interfaces carrying data volumes that break the usual patterns: large
-scenes, long-running edit sessions, thousands of live objects held in memory at once. Custom render
-and memory strategies to keep all of it at interactive speed.
-
-**Direction and mentorship.** Setting technical direction, reviewing for craft rather than just
-correctness, and growing the engineers who take the work forward.
-
-<br>
-
-## How I work
-
-I start from the problem rather than a spec. Most of what I've built began as something I proposed.
-
-I design it before I build it, and I keep redesigning while I build. Being the same person for both
-means the design can change the moment the code says it should.
-
-I write the code, including the parts nobody volunteers for: the state model, the edge cases, the
-empty states.
-
-I keep the tooling fast on purpose. Build times, local setup and feedback loops are part of the
-work, not cleanup for afterwards.
-
-I review for craft as much as correctness, and I mentor the engineers I work with.
-
-<br>
-
-## Open source
+## Open Source
 
 <!-- shipping:start -->
-| Project | What it is | |
-| :-- | :-- | :-- |
-| **[session-steward](https://github.com/mallikcheripally/session-steward)** | Local session manager for Codex and Claude Code — keeps context, history and state where you can actually see it | `v0.13.0` · 1.2k downloads/mo |
-| **[colore-js](https://github.com/mallikcheripally/colore-js)** | Color toolkit: conversion across every CSS format, manipulation, harmony generation, and contrast/accessibility analysis | `v2.0.1` · 544 downloads/mo |
-| **[deep-equal-js](https://github.com/mallikcheripally/deep-equal-js)** | Deep equality checks, written for the hot path | `v0.2.2` · 368 downloads/mo |
-| **[react-refocus](https://github.com/mallikcheripally/react-refocus)** | Focus management for React — keyboard navigation and a11y primitives that don't fight the DOM | `v0.0.2` · 156 downloads/mo |
+- [session-steward](https://github.com/mallikcheripally/session-steward) (1.2k downloads a month)<br>
+  See all your Claude Code and Codex sessions in one place, clean up old ones safely, or continue a session in the other tool. Runs in the browser, the terminal or over MCP. [More](https://mallikcheripally.com/open-source/session-steward)
+- [colore-js](https://github.com/mallikcheripally/colore-js)<br>
+  A TypeScript color library with no dependencies. Mix colors in OKLCH, build palettes and themes, and check and fix text contrast (WCAG 2 and APCA). [More](https://mallikcheripally.com/open-source/colore-js)
 <!-- shipping:end -->
 
-<br>
+## Writing
 
-## Toolbelt
+I write about how AI agents like Claude Code and Codex work, and where they break.
 
-<table>
-<tr>
-<td valign="top"><b>Interface</b></td>
-<td>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0B0E14?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0B0E14">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0B0E14?style=flat-square&logo=javascript&logoColor=F7DF1E&labelColor=0B0E14">
-<img alt="React" src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=61DAFB&labelColor=0B0E14">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-0B0E14?style=flat-square&logo=nextdotjs&logoColor=FFFFFF&labelColor=0B0E14">
-<img alt="Redux" src="https://img.shields.io/badge/Redux-0B0E14?style=flat-square&logo=redux&logoColor=764ABC&labelColor=0B0E14">
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-0B0E14?style=flat-square&logo=tailwindcss&logoColor=38BDF8&labelColor=0B0E14">
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Runtime&nbsp;&amp;&nbsp;data</b></td>
-<td>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-0B0E14?style=flat-square&logo=nodedotjs&logoColor=5FA04E&labelColor=0B0E14">
-<img alt="Python" src="https://img.shields.io/badge/Python-0B0E14?style=flat-square&logo=python&logoColor=FFD343&labelColor=0B0E14">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=4A90D9&labelColor=0B0E14">
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0B0E14?style=flat-square&logo=mongodb&logoColor=47A248&labelColor=0B0E14">
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Craft</b></td>
-<td>
-<img alt="Jest" src="https://img.shields.io/badge/Jest-0B0E14?style=flat-square&logo=jest&logoColor=C21325&labelColor=0B0E14">
-<img alt="Rspack" src="https://img.shields.io/badge/Rspack-0B0E14?style=flat-square&labelColor=0B0E14&color=0B0E14">
-<img alt="webpack" src="https://img.shields.io/badge/webpack-0B0E14?style=flat-square&logo=webpack&logoColor=8DD6F9&labelColor=0B0E14">
-<img alt="Figma" src="https://img.shields.io/badge/Figma-0B0E14?style=flat-square&logo=figma&logoColor=F24E1E&labelColor=0B0E14">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-0B0E14?style=flat-square&logo=docker&logoColor=2496ED&labelColor=0B0E14">
-</td>
-</tr>
-</table>
+- [How AI Agents Actually Work: The Agent Loop Explained](https://mallikcheripally.com/writing/how-ai-agents-work)
+- [Prompt Injection in AI Agents: A Complete Guide With Examples](https://mallikcheripally.com/writing/prompt-injection)
 
-<br>
-
-## Contribution graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/output/snake.svg">
-  <img alt="My contribution graph being slowly eaten by a snake" src="https://raw.githubusercontent.com/mallikcheripally/mallikcheripally/output/snake.svg" width="100%">
-</picture>
-
-</div>
-
-<br>
+More at [mallikcheripally.com/writing](https://mallikcheripally.com/writing).
