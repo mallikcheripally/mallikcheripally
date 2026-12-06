@@ -17,7 +17,7 @@ More case studies at [mallikcheripally.com/work](https://mallikcheripally.com/wo
 ## Open Source
 
 <!-- shipping:start -->
-- [session-steward](https://github.com/mallikcheripally/session-steward) (1.2k downloads a month)<br>
+- [session-steward](https://github.com/mallikcheripally/session-steward) (1.3k downloads a month)<br>
   See all your Claude Code and Codex sessions in one place, clean up old ones safely, or continue a session in the other tool. Runs in the browser, the terminal or over MCP. [More](https://mallikcheripally.com/open-source/session-steward)
 - [colore-js](https://github.com/mallikcheripally/colore-js)<br>
   A TypeScript color library with no dependencies. Mix colors in OKLCH, build palettes and themes, and check and fix text contrast (WCAG 2 and APCA). [More](https://mallikcheripally.com/open-source/colore-js)
